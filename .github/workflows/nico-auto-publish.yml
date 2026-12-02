@@ -1,0 +1,111 @@
+name: Auto-publish Nico website changes
+
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, ready_for_review, synchronize, edited]
+  push:
+    branches: [main]
+  check_run:
+    types: [completed]
+  schedule:
+    # Reconcile stale branches even when token-originated events are suppressed.
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nico-auto-publish
+  cancel-in-progress: false
+
+jobs:
+  reconcile:
+    if: >-
+      github.repository == 'Dunkens/callontheway-website' &&
+      (github.event_name != 'pull_request_target' ||
+       (github.event.pull_request.user.login == 'Chief-Reif' &&
+        github.event.pull_request.user.id == 271337796 &&
+        github.event.pull_request.head.repo.full_name == github.repository &&
+        github.event.pull_request.draft == false)) &&
+      (github.event_name != 'check_run' || github.event.check_run.app.id == 85455)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      # Run only trusted default-branch code. Never check out or execute PR code.
+      - name: Refresh eligible branches and enable checked squash merge
+        uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8
+        env:
+          GH_TOKEN: ${{ github.token }}
+        with:
+          script: |
+            const { execFileSync } = require('node:child_process');
+            const owner = 'Dunkens';
+            const repo = 'callontheway-website';
+            const fullName = `${owner}/${repo}`;
+            const eligible = pr =>
+              pr.state === 'open' && pr.draft === false &&
+              pr.user?.login === 'Chief-Reif' && pr.user?.id === 271337796 &&
+              pr.base?.ref === 'main' && pr.head?.ref !== 'main' &&
+              pr.base?.repo?.full_name === fullName &&
+              pr.head?.repo?.full_name === fullName &&
+              /^[0-9a-f]{40}$/.test(pr.head?.sha || '');
+            const listed = await github.paginate(github.rest.pulls.list, {
+              owner, repo, state: 'open', base: 'main', per_page: 100
+            });
+            const candidates = listed.filter(eligible);
+            core.info(`Found ${candidates.length} eligible Nico pull request(s).`);
+            for (const candidate of candidates) {
+              try {
+                let { data: pr } = await github.rest.pulls.get({
+                  owner, repo, pull_number: candidate.number
+                });
+                if (!eligible(pr)) continue;
+                const { data: base } = await github.rest.git.getRef({
+                  owner, repo, ref: 'heads/main'
+                });
+                const { data: comparison } = await github.rest.repos.compareCommits({
+                  owner, repo, base: base.object.sha, head: pr.head.sha
+                });
+                if (comparison.behind_by > 0) {
+                  const oldHead = pr.head.sha;
+                  core.info(`Refreshing PR #${pr.number} from main without force-pushing.`);
+                  await github.rest.pulls.updateBranch({
+                    owner, repo, pull_number: pr.number, expected_head_sha: oldHead
+                  });
+                  let changed = false;
+                  for (let attempt = 0; attempt < 8; attempt++) {
+                    await new Promise(resolve => setTimeout(resolve, 1000));
+                    ({ data: pr } = await github.rest.pulls.get({
+                      owner, repo, pull_number: candidate.number
+                    }));
+                    if (!eligible(pr)) break;
+                    if (pr.head.sha !== oldHead) { changed = true; break; }
+                  }
+                  if (!changed || !eligible(pr)) {
+                    core.warning(`PR #${candidate.number}: branch refresh is pending or request changed; leave blocked.`);
+                    continue;
+                  }
+                }
+                // Refetch to avoid publishing a draft/closed/retargeted request.
+                ({ data: pr } = await github.rest.pulls.get({
+                  owner, repo, pull_number: candidate.number
+                }));
+                if (!eligible(pr)) continue;
+                const output = execFileSync('gh', [
+                  'pr', 'merge', String(pr.number), '--repo', fullName,
+                  '--auto', '--squash', '--match-head-commit', pr.head.sha
+                ], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+                core.info(`PR #${pr.number}: checked squash merge requested.`);
+                if (output.trim()) core.info(output.trim());
+              } catch (error) {
+                // Never fall back to --admin, force-push, or a fabricated check.
+                // Do not serialize request objects, headers, tokens, or PR text.
+                const status = Number.isInteger(error.status) ? error.status : 'API/CLI';
+                core.setFailed(`PR #${candidate.number}: auto-publication blocked (${status}). Check conflicts, permissions and production gates.`);
+              }
+            }

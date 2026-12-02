@@ -70,7 +70,7 @@ For new factual claims, open current authoritative federal, Florida, local-gover
 
 Keep substantive content static and crawlable. Preserve unique title, description, canonical, robots, author, Open Graph, and X metadata as appropriate. New articles/guides need Article and BreadcrumbList schema; Article includes headline, description, image, author, publisher, publication/modification dates, and `mainEntityOfPage`. FAQPage schema is allowed only when the identical questions and answers are visibly present. Do not manufacture FAQ content solely to add schema.
 
-Run checks appropriate to the actual change before requesting review:
+Run checks appropriate to the actual change before marking a pull request ready for automatic publication:
 
 - Structural HTML and exactly one `main` and H1 on every blog page; validate affected pages and preserve the rest.
 - Topic/title/canonical uniqueness, useful depth, accurate dates, internal/external links, source support, and prohibited language.
@@ -87,12 +87,14 @@ Preview checks must not submit real customer forms, click phone/contact actions,
 
 Never put passwords, tokens, keys, personal/customer data, or private integration credentials in files, commits, pull requests, screenshots, logs, reports, or frontend code. Do not copy credentials from another connector or project. Access to source code is not permission to obtain credentials. Preserve preview noindex behavior; do not apply preview indexing restrictions to production.
 
-## 8. Submit for review; do not bypass publication controls
+## 8. Automatic agency publication; preserve production controls
 
-Create a separate branch from current `main` for each task. Commit only the intended changes. Open a pull request describing the purpose, affected URLs/files, source evidence where relevant, original image paths where relevant, validation results, and any limitations. Provide the Cloudflare branch preview for review and verify the real Cloudflare Pages check passes.
+On December 2, 2026, Dustin authorized Nico's website changes to publish automatically without a manual owner-approval wait. The eligible agency account is `Chief-Reif` (GitHub user ID `271337796`). The workflow in `.github/workflows/nico-auto-publish.yml` handles non-draft, same-repository agency PRs into `main`; it does not automatically publish other authors' PRs.
 
-Agency pull requests require the owner's review through the existing `CODEOWNERS` process. New commits can invalidate previous approvals. Resolve comments, refresh stale branches while preserving both sides, and revalidate the exact final head. Leave the agency PR for the owner to approve and release; do not self-approve, impersonate the owner, use `--admin`, weaken rules, or manufacture check results.
+Create a separate branch from current `main` for each task. Commit only the intended changes. Keep the PR in draft while editing or validation is incomplete. Before marking it ready, document the purpose, affected URLs/files, source evidence and original image paths where relevant, validation results, and limitations. Inspect the Cloudflare preview. Marking it ready or opening it non-draft is a request to publish automatically once the production requirements pass. Return it to draft or close it before merging if publication should be withdrawn.
 
-The owner's existing human-review exception for owner-operated scheduled content is not available to agency agents. Owner-operated releases follow `.github/SEO-COLLABORATION.md` and the separately authorized workflow. Commit author strings alone are not proof of provenance: verify reviewed local commit/tree identities and the exact remote PR head/scope before any owner exception is used.
+The old manual owner-review ruleset is retained disabled. `CODEOWNERS` still identifies the owner but any resulting review request is optional, not an approval gate. The separate production-gates ruleset remains active with no bypass actors. It requires PRs, an up-to-date branch, resolved conversations, and the real Cloudflare Pages check from the designated Cloudflare GitHub App; it blocks force pushes and deletion of `main`. Resolve conflicts and comments without discarding another contributor's work. Do not impersonate the owner, use `--admin`, weaken these gates, or manufacture check results. Automatic publication does not expand the assigned work or remove the separate-authorization boundaries in section 3.
 
-If a required check fails or is missing, mergeability is unresolved, or scope/provenance is ambiguous, stop and leave the PR open with a clear blocker. After an owner-approved release, verify the affected production pages, images, links, hub entries, and sitemap over HTTPS as applicable. Report what was actually changed and verified; distinguish a proposal, a PR, a merged change, and confirmed production behavior.
+Owner-operated scheduled content remains a separate authorized process with unchanged cadence and QA. It no longer needs the old human-review bypass. Commit author strings alone are not proof of provenance: verify the reviewed local commit/tree and exact remote head/scope for owner-operated releases.
+
+If a required check fails or is missing, mergeability is unresolved, or scope/provenance is ambiguous, leave the PR blocked and report the issue. A passing build is not a substitute for content or integration QA. After automatic merging and production deployment, verify affected pages, images, links, hub entries, and sitemap over HTTPS as applicable. Report actual changes and verified results; distinguish a proposal, a PR, a merged change, and confirmed production behavior.
