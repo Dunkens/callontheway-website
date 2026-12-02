@@ -1,0 +1,4 @@
+# On The Way retains review ownership of the entire website.
+# This includes this CODEOWNERS file and future automation/configuration files.
+* @Dunkens
+/.github/ @Dunkens
