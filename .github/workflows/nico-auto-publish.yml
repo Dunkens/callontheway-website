@@ -1,9 +1,8 @@
 name: Auto-publish Nico website changes
 
 on:
-  pull_request_target:
-    branches: [main]
-    types: [opened, reopened, ready_for_review, synchronize, edited]
+  # Public-repository policy blocks pull_request_target. Reconcile trusted main
+  # when Cloudflare finishes, main changes, or the existing fallback runs.
   push:
     branches: [main]
   check_run:
@@ -24,11 +23,6 @@ jobs:
   reconcile:
     if: >-
       github.repository == 'Dunkens/callontheway-website' &&
-      (github.event_name != 'pull_request_target' ||
-       (github.event.pull_request.user.login == 'Chief-Reif' &&
-        github.event.pull_request.user.id == 271337796 &&
-        github.event.pull_request.head.repo.full_name == github.repository &&
-        github.event.pull_request.draft == false)) &&
       (github.event_name != 'check_run' || github.event.check_run.app.id == 85455)
     runs-on: ubuntu-latest
     timeout-minutes: 5
