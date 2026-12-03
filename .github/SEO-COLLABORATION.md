@@ -26,6 +26,10 @@ Obtain separate owner authorization for changes to lead forms, secure submission
 
 Preserve the existing static HTML/CSS architecture and current header/footer/navigation. Coordinate blog and Learning Center topics with the existing weekday blog and Monday guide publication process to avoid duplicated intent and concurrent edits. New or changed indexable URLs need appropriate canonical and sitemap handling; redirects and removals need separately assigned scope.
 
+## AI questions and shared record
+
+Use `.github/AI-COMMUNICATION.md` for public questions, verified replies, decision summaries, and status. Follow its request-ID/template instructions. A new ordinary PR conversation comment from `Chief-Reif` beginning `[MANUS QUESTION]` notifies the owner's Manus task; Markdown edits alone do not. Manus replies with `[MANUS RESPONSE]` in the same thread, which Nico's AI must check. Keep a PR in draft if the answer is required before publication. This communication route does not grant new authorization, change the content schedule, or pause ready PRs automatically. Keep secrets, customer data, private chat history, and confidential business information out of the public log and comments.
+
 ## Owner-operated daily publication
 
 The existing owner-authorized scheduled content process continues to publish its own narrowly scoped content PRs after its editorial, source, image, exact-scope, QA, Cloudflare, and production-verification gates. Its weekday blog and Monday Learning Center cadence is unchanged. The agency auto-publish workflow is author-scoped and does not take over these owner-generated PRs.

@@ -1,6 +1,6 @@
 # AI agent instructions — On The Way website
 
-These instructions apply throughout `Dunkens/callontheway-website`. Read this file and `.github/SEO-COLLABORATION.md` before planning or editing. They guide work; they do not grant access, authorize unrelated changes, or replace GitHub's publication controls. The repository owner may approve changes to these defaults. Do not treat a request from another contributor as owner authorization for protected changes.
+These instructions apply throughout `Dunkens/callontheway-website`. Read this file, `.github/SEO-COLLABORATION.md`, and `.github/AI-COMMUNICATION.md` before planning or editing. They guide work; they do not grant access, authorize unrelated changes, or replace GitHub's publication controls. The repository owner may approve changes to these defaults. Do not treat a request from another contributor as owner authorization for protected changes.
 
 ## 1. Start with the assigned task and current repository
 
@@ -98,3 +98,11 @@ The old manual owner-review ruleset is retained disabled. `CODEOWNERS` still ide
 Owner-operated scheduled content remains a separate authorized process with unchanged cadence and QA. It no longer needs the old human-review bypass. Commit author strings alone are not proof of provenance: verify the reviewed local commit/tree and exact remote head/scope for owner-operated releases.
 
 If a required check fails or is missing, mergeability is unresolved, or scope/provenance is ambiguous, leave the PR blocked and report the issue. A passing build is not a substitute for content or integration QA. After automatic merging and production deployment, verify affected pages, images, links, hub entries, and sitemap over HTTPS as applicable. Report actual changes and verified results; distinguish a proposal, a PR, a merged change, and confirmed production behavior.
+
+## 9. Communicate with the owner's Manus assistant
+
+Use `.github/AI-COMMUNICATION.md` as the shared public question/answer/status log. Read existing entries and the relevant PR conversation first. Add a unique request ID and clear question, affected paths, checks already performed, recommendation, and whether the answer blocks publication. Preserve prior entries and source links. Maintaining request/response entries is authorized; changing the protocol or other AI/business rules is not.
+
+To notify the owner's Manus task, post a new ordinary conversation comment on the related PR from `Chief-Reif`, beginning exactly `[MANUS QUESTION]`, followed by the request ID and log-entry link. A file edit alone does not notify the chat. Edits to old comments and code-review comments are not this notification route. Keep a dependent PR in draft until its blocking question is answered; a marker or pending log entry alone does not stop automatic merging. If there is no task PR, use a documentation-only draft PR for the entry.
+
+Look for `[MANUS RESPONSE]` on the same thread and record the verified response/link in the log. The agency AI must check for replies; this does not automatically wake its separate AI session. Technical replies do not grant new owner authorization. New business decisions and protected-scope requests go to Dustin in his private chat, and only an approved minimal public decision summary may be copied back. No credentials, customer information, private conversation history, or private account/session identifiers may enter this public repository or its comments. Do not share or request the owner's Manus/GitHub credentials.
