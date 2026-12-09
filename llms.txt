@@ -7,59 +7,58 @@ Address: 18711 N Dale Mabry Hwy, Suite 7, Lutz, Florida 33548. Phone: (813) 922-
 ## Start here
 
 - [Home](https://callontheway.com/): Business overview and service information.
-- [Pricing](https://callontheway.com/pricing.html): Diagnostic pricing, replacement estimates, and Comfort Club plans.
-- [Contact and request service](https://callontheway.com/pages/contact.html): Contact details and the service request form.
-- [Frequently asked questions](https://callontheway.com/faq.html): Answers about services, diagnostics, estimates, and membership.
+- [Pricing](https://callontheway.com/pricing/): Diagnostic pricing, replacement estimates, and Comfort Club plans.
+- [Contact and request service](https://callontheway.com/contact/): Contact details and the service request form.
+- [Frequently asked questions](https://callontheway.com/faq/): Answers about services, diagnostics, estimates, and membership.
 
 ## Air conditioning
 
-- [Air conditioning services](https://callontheway.com/pages/services/ac/index.html): Overview of cooling services.
-- [Air conditioning repair](https://callontheway.com/pages/services/ac/air-conditioning-repair.html): AC diagnosis and repair.
-- [AC installation](https://callontheway.com/pages/services/ac/ac-installation.html): New air conditioning system installation.
+- [Air conditioning services](https://callontheway.com/services/air-conditioning/): Overview of cooling services.
+- [Air conditioning repair](https://callontheway.com/services/air-conditioning-repair/): AC diagnosis and repair.
+- [AC installation](https://callontheway.com/services/air-conditioner-installation/): New air conditioning system installation.
 - [AC replacement](https://callontheway.com/pages/services/ac/ac-replacement.html): Replacing an existing air conditioning system.
 - [AC maintenance](https://callontheway.com/pages/services/ac/ac-maintenance.html): Routine air conditioning maintenance.
 
 ## Heating
 
-- [Heating services](https://callontheway.com/pages/services/heating/index.html): Overview of heating services.
-- [Furnace repair](https://callontheway.com/pages/services/heating/furnace-repair.html): Gas and electric furnace repair.
-- [Heat Pump repair](https://callontheway.com/pages/services/heating/heat-pump-repair.html): Heat Pump diagnosis and repair.
-- [Heat Pump installation](https://callontheway.com/pages/services/heating/heat-pump-installation.html): New Heat Pump system installation.
+- [Heating services](https://callontheway.com/services/heating/): Overview of heating services.
+- [Furnace repair](https://callontheway.com/services/furnace-repair/): Gas and electric furnace repair.
+- [Heat Pump repair](https://callontheway.com/services/heat-pump-repair/): Heat Pump diagnosis and repair.
+- [Heat Pump installation](https://callontheway.com/services/heat-pump-installation/): New Heat Pump system installation.
 - [Heating Tune-Up](https://callontheway.com/pages/services/heating/heating-tune-up.html): Heating system maintenance.
 
 ## Indoor air quality
 
-- [Indoor air quality services](https://callontheway.com/pages/services/air-quality/index.html): Overview of air quality and ductwork services.
-- [Air purifier installation](https://callontheway.com/pages/services/air-quality/air-purifier-installation.html): Whole-home air purifier installation.
-- [UV light installation](https://callontheway.com/pages/services/air-quality/uv-light-installation.html): HVAC UV light installation.
-- [Whole-home dehumidifier installation](https://callontheway.com/pages/services/air-quality/whole-home-dehumidifier-installation.html): Whole-home humidity control equipment.
-- [Duct sealing](https://callontheway.com/pages/services/air-quality/duct-sealing.html): Sealing leaks in existing ductwork.
+- [Indoor air quality services](https://callontheway.com/services/indoor-air-quality/): Overview of air quality and ductwork services.
+- [Air purifier installation](https://callontheway.com/services/air-purifier-installation/): Whole-home air purifier installation.
+- [UV light installation](https://callontheway.com/services/uv-light-installation/): HVAC UV light installation.
+- [Whole-home dehumidifier installation](https://callontheway.com/services/whole-home-dehumidifier-installation/): Whole-home humidity control equipment.
+- [Duct sealing](https://callontheway.com/services/duct-sealing/): Sealing leaks in existing ductwork.
 
 ## Areas we serve
 
-- [Service locations](https://callontheway.com/pages/locations/index.html): Published service location directory.
-- [Lutz](https://callontheway.com/pages/locations/lutz.html): AC repair and HVAC services in Lutz.
-- [Wesley Chapel](https://callontheway.com/pages/locations/wesley-chapel.html): AC repair and HVAC services in Wesley Chapel.
+- [Service locations](https://callontheway.com/service-areas/): Published service location directory.
+- [Wesley Chapel](https://callontheway.com/service-areas/wesley-chapel-fl/): AC repair and HVAC services in Wesley Chapel.
 - [Carrollwood](https://callontheway.com/pages/locations/carrollwood.html): AC repair and HVAC services in Carrollwood.
 - [New Tampa](https://callontheway.com/pages/locations/new-tampa.html): AC repair and HVAC services in New Tampa.
-- [Land O' Lakes](https://callontheway.com/pages/locations/land-o-lakes.html): AC repair and HVAC services in Land O' Lakes.
+- [Land O' Lakes](https://callontheway.com/service-areas/land-o-lakes-fl/): AC repair and HVAC services in Land O' Lakes.
 - [Seminole Heights](https://callontheway.com/pages/locations/seminole-heights.html): AC repair and HVAC services in Seminole Heights.
-- [Temple Terrace](https://callontheway.com/pages/locations/temple-terrace.html): AC repair and HVAC services in Temple Terrace.
+- [Temple Terrace](https://callontheway.com/service-areas/temple-terrace-fl/): AC repair and HVAC services in Temple Terrace.
 - [East Tampa](https://callontheway.com/pages/locations/east-tampa.html): AC repair and HVAC services in East Tampa.
 - [University Area](https://callontheway.com/pages/locations/university-area.html): AC repair and HVAC services in University Area.
 - [Northdale](https://callontheway.com/pages/locations/northdale.html): AC repair and HVAC services in Northdale.
-- [Spring Hill](https://callontheway.com/pages/locations/spring-hill.html): AC repair and HVAC services in Spring Hill.
-- [Dade City](https://callontheway.com/pages/locations/dade-city.html): AC repair and HVAC services in Dade City.
-- [Zephyrhills](https://callontheway.com/pages/locations/zephyrhills.html): AC repair and HVAC services in Zephyrhills.
+- [Spring Hill](https://callontheway.com/service-areas/spring-hill-fl/): AC repair and HVAC services in Spring Hill.
+- [Dade City](https://callontheway.com/service-areas/dade-city-fl/): AC repair and HVAC services in Dade City.
+- [Zephyrhills](https://callontheway.com/service-areas/zephyrhills-fl/): AC repair and HVAC services in Zephyrhills.
 
 ## Learning center
 
-- [HVAC Learning Center](https://callontheway.com/pages/learning-center/index.html): Guides to HVAC repairs, replacement, equipment, and maintenance.
-- [Choosing an AC filter](https://callontheway.com/pages/learning-center/choose-ac-filter-tampa.html): Filter fit, MERV ratings, and airflow compatibility.
-- [Heat Pump vs. central AC](https://callontheway.com/pages/learning-center/heat-pump-vs-central-ac-florida.html): Comparing cooling and heating system options.
-- [AC replacement quote checklist](https://callontheway.com/pages/learning-center/ac-replacement-quote-tampa-checklist.html): Questions about equipment, sizing, scope, permits, and warranties.
+- [HVAC Learning Center](https://callontheway.com/learning-center/): Guides to HVAC repairs, replacement, equipment, and maintenance.
+- [Choosing an AC filter](https://callontheway.com/learning-center/choose-ac-filter-tampa/): Filter fit, MERV ratings, and airflow compatibility.
+- [Heat Pump vs. central AC](https://callontheway.com/learning-center/heat-pump-vs-central-ac-florida/): Comparing cooling and heating system options.
+- [AC replacement quote checklist](https://callontheway.com/learning-center/ac-replacement-quote-tampa-checklist/): Questions about equipment, sizing, scope, permits, and warranties.
 
 ## Optional
 
-- [Privacy policy](https://callontheway.com/privacy-policy.html): Website privacy information.
-- [Terms and conditions](https://callontheway.com/terms-and-conditions.html): Website terms of use.
+- [Privacy policy](https://callontheway.com/privacy-policy/): Website privacy information.
+- [Terms and conditions](https://callontheway.com/terms-and-conditions/): Website terms of use.
