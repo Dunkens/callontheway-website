@@ -5,37 +5,259 @@
 # =====================================================
 
 
-# --- Old WordPress/Legacy URLs → New Pages ---
+# --- Old WordPress/Legacy URLs -> current pages (no chains) ---
 
-# AC Diagnostic (old Tampa page → new AC diagnostic or homepage)
-/ac-diagnostic-service-in-tampa/ /pages/services/ac/index.html 301
-/ac-diagnostic-service-in-tampa/* /pages/services/ac/index.html 301
+# AC Diagnostic (old Tampa page)
+/ac-diagnostic-service-in-tampa/ /services/air-conditioning/ 301
 
-# AC Repair location pages (old format → new location pages)
-/air-conditioning-repair-services-in-lutz/ /pages/locations/lutz.html 301
-/air-conditioning-repair-services-in-lutz/* /pages/locations/lutz.html 301
+# Lutz AC repair (business is in Lutz; the homepage covers it)
+/air-conditioning-repair-services-in-lutz/ / 301
 
-/air-conditioning-repair-temple-terrace/ /pages/locations/temple-terrace.html 301
-/air-conditioning-repair-temple-terrace/* /pages/locations/temple-terrace.html 301
+# Temple Terrace AC repair
+/air-conditioning-repair-temple-terrace/ /service-areas/temple-terrace-fl/ 301
 
-/air-conditioning-repair-east-tampa/ /pages/locations/east-tampa.html 301
-/air-conditioning-repair-east-tampa/* /pages/locations/east-tampa.html 301
+# East Tampa AC repair
+/air-conditioning-repair-east-tampa/ /pages/locations/east-tampa 301
 
-/air-conditioning-repair-university-fl/ /pages/locations/university-area.html 301
-/air-conditioning-repair-university-fl/* /pages/locations/university-area.html 301
+# University area AC repair
+/air-conditioning-repair-university-fl/ /pages/locations/university-area 301
 
-# Heating installation (old → new heating page)
-/heating-installation-in-tampa/ /pages/services/heating/heating-installation.html 301
-/heating-installation-in-tampa/* /pages/services/heating/heating-installation.html 301
+# Heating installation
+/heating-installation-in-tampa/ /services/heat-pump-installation/ 301
 
-# Heat pump installation (old → new heat pump page)
-/heat-pump-installation-cooling-mode/ /pages/services/heating/heat-pump-installation.html 301
-/heat-pump-installation-cooling-mode/* /pages/services/heating/heat-pump-installation.html 301
+# Heat Pump installation
+/heat-pump-installation-cooling-mode/ /services/heat-pump-installation/ 301
 
-# HVAC services Pinellas County (old → locations page)
-/hvac-services-in-pinellas-county/ /pages/locations/index.html 301
-/hvac-services-in-pinellas-county/* /pages/locations/index.html 301
+# HVAC services Pinellas County
+/hvac-services-in-pinellas-county/ /service-areas/ 301
 
-# Old service areas path
-/service-areas/ /pages/locations/index.html 301
-/service-areas/* /pages/locations/index.html 301
+# --- December 2026 URL restructure (approved by Dustin): old /pages/... and .html URLs -> flat URLs ---
+
+/pages/services/ /services/ 301
+/pages/services /services/ 301
+/pages/services/index.html /services/ 301
+/pages/services/ac/ /services/air-conditioning/ 301
+/pages/services/ac /services/air-conditioning/ 301
+/pages/services/ac/index.html /services/air-conditioning/ 301
+/pages/services/heating/ /services/heating/ 301
+/pages/services/heating /services/heating/ 301
+/pages/services/heating/index.html /services/heating/ 301
+/pages/services/air-quality/ /services/indoor-air-quality/ 301
+/pages/services/air-quality /services/indoor-air-quality/ 301
+/pages/services/air-quality/index.html /services/indoor-air-quality/ 301
+/pages/services/ac/air-conditioning-repair.html /services/air-conditioning-repair/ 301
+/pages/services/ac/air-conditioning-repair /services/air-conditioning-repair/ 301
+/pages/services/ac/ac-installation.html /services/air-conditioner-installation/ 301
+/pages/services/ac/ac-installation /services/air-conditioner-installation/ 301
+/pages/services/ac/ac-tune-up.html /services/air-conditioning-tune-up/ 301
+/pages/services/ac/ac-tune-up /services/air-conditioning-tune-up/ 301
+/pages/services/heating/heat-pump-repair.html /services/heat-pump-repair/ 301
+/pages/services/heating/heat-pump-repair /services/heat-pump-repair/ 301
+/pages/services/heating/heat-pump-installation.html /services/heat-pump-installation/ 301
+/pages/services/heating/heat-pump-installation /services/heat-pump-installation/ 301
+/pages/services/heating/heat-pump-tune-up.html /services/heat-pump-tune-up/ 301
+/pages/services/heating/heat-pump-tune-up /services/heat-pump-tune-up/ 301
+/pages/services/heating/furnace-repair.html /services/furnace-repair/ 301
+/pages/services/heating/furnace-repair /services/furnace-repair/ 301
+/pages/services/heating/thermostat-repair.html /services/thermostat-repair/ 301
+/pages/services/heating/thermostat-repair /services/thermostat-repair/ 301
+/pages/locations/ /service-areas/ 301
+/pages/locations /service-areas/ 301
+/pages/locations/index.html /service-areas/ 301
+/pages/learning-center/ /learning-center/ 301
+/pages/learning-center /learning-center/ 301
+/pages/learning-center/index.html /learning-center/ 301
+/faq.html /faq/ 301
+/faq /faq/ 301
+/pricing.html /pricing/ 301
+/pricing /pricing/ 301
+/pages/contact.html /contact/ 301
+/pages/contact /contact/ 301
+/privacy-policy.html /privacy-policy/ 301
+/privacy-policy /privacy-policy/ 301
+/terms-and-conditions.html /terms-and-conditions/ 301
+/terms-and-conditions /terms-and-conditions/ 301
+/pages/services/air-quality/whole-home-dehumidifier-installation.html /services/whole-home-dehumidifier-installation/ 301
+/pages/services/air-quality/whole-home-dehumidifier-installation /services/whole-home-dehumidifier-installation/ 301
+/pages/services/air-quality/air-purifier-installation.html /services/air-purifier-installation/ 301
+/pages/services/air-quality/air-purifier-installation /services/air-purifier-installation/ 301
+/pages/services/air-quality/uv-light-installation.html /services/uv-light-installation/ 301
+/pages/services/air-quality/uv-light-installation /services/uv-light-installation/ 301
+/pages/services/air-quality/duct-repair.html /services/duct-repair/ 301
+/pages/services/air-quality/duct-repair /services/duct-repair/ 301
+/pages/services/air-quality/duct-sealing.html /services/duct-sealing/ 301
+/pages/services/air-quality/duct-sealing /services/duct-sealing/ 301
+/pages/services/air-quality/duct-installation.html /services/duct-installation/ 301
+/pages/services/air-quality/duct-installation /services/duct-installation/ 301
+/pages/locations/dade-city.html /service-areas/dade-city-fl/ 301
+/pages/locations/dade-city /service-areas/dade-city-fl/ 301
+/pages/locations/land-o-lakes.html /service-areas/land-o-lakes-fl/ 301
+/pages/locations/land-o-lakes /service-areas/land-o-lakes-fl/ 301
+/pages/locations/spring-hill.html /service-areas/spring-hill-fl/ 301
+/pages/locations/spring-hill /service-areas/spring-hill-fl/ 301
+/pages/locations/temple-terrace.html /service-areas/temple-terrace-fl/ 301
+/pages/locations/temple-terrace /service-areas/temple-terrace-fl/ 301
+/pages/locations/wesley-chapel.html /service-areas/wesley-chapel-fl/ 301
+/pages/locations/wesley-chapel /service-areas/wesley-chapel-fl/ 301
+/pages/locations/zephyrhills.html /service-areas/zephyrhills-fl/ 301
+/pages/locations/zephyrhills /service-areas/zephyrhills-fl/ 301
+/pages/learning-center/ac-maintenance-plan-vs-tune-up-tampa.html /learning-center/ac-maintenance-plan-vs-tune-up-tampa/ 301
+/pages/learning-center/ac-maintenance-plan-vs-tune-up-tampa /learning-center/ac-maintenance-plan-vs-tune-up-tampa/ 301
+/pages/learning-center/ac-repair-second-opinion-tampa.html /learning-center/ac-repair-second-opinion-tampa/ 301
+/pages/learning-center/ac-repair-second-opinion-tampa /learning-center/ac-repair-second-opinion-tampa/ 301
+/pages/learning-center/ac-replacement-cost-tampa.html /learning-center/ac-replacement-cost-tampa/ 301
+/pages/learning-center/ac-replacement-cost-tampa /learning-center/ac-replacement-cost-tampa/ 301
+/pages/learning-center/ac-replacement-permit-tampa-2026.html /learning-center/ac-replacement-permit-tampa/ 301
+/pages/learning-center/ac-replacement-permit-tampa-2026 /learning-center/ac-replacement-permit-tampa/ 301
+/pages/learning-center/ac-replacement-quote-tampa-checklist.html /learning-center/ac-replacement-quote-tampa-checklist/ 301
+/pages/learning-center/ac-replacement-quote-tampa-checklist /learning-center/ac-replacement-quote-tampa-checklist/ 301
+/pages/learning-center/ac-size-tampa-manual-j.html /learning-center/ac-size-tampa-manual-j/ 301
+/pages/learning-center/ac-size-tampa-manual-j /learning-center/ac-size-tampa-manual-j/ 301
+/pages/learning-center/choose-ac-filter-tampa.html /learning-center/choose-ac-filter-tampa/ 301
+/pages/learning-center/choose-ac-filter-tampa /learning-center/choose-ac-filter-tampa/ 301
+/pages/learning-center/heat-pump-vs-central-ac-florida.html /learning-center/heat-pump-vs-central-ac-florida/ 301
+/pages/learning-center/heat-pump-vs-central-ac-florida /learning-center/heat-pump-vs-central-ac-florida/ 301
+/pages/learning-center/mini-split-vs-duct-extension-addition-tampa.html /learning-center/mini-split-vs-duct-extension-addition-tampa/ 301
+/pages/learning-center/mini-split-vs-duct-extension-addition-tampa /learning-center/mini-split-vs-duct-extension-addition-tampa/ 301
+/pages/learning-center/r410a-ac-repair-refrigerant-transition-tampa.html /learning-center/r410a-ac-repair-refrigerant-transition-tampa/ 301
+/pages/learning-center/r410a-ac-repair-refrigerant-transition-tampa /learning-center/r410a-ac-repair-refrigerant-transition-tampa/ 301
+/pages/learning-center/seal-repair-replace-ductwork-tampa.html /learning-center/seal-repair-replace-ductwork-tampa/ 301
+/pages/learning-center/seal-repair-replace-ductwork-tampa /learning-center/seal-repair-replace-ductwork-tampa/ 301
+/pages/learning-center/seer2-rating-tampa-ac.html /learning-center/seer2-rating-tampa-ac/ 301
+/pages/learning-center/seer2-rating-tampa-ac /learning-center/seer2-rating-tampa-ac/ 301
+/pages/learning-center/single-stage-two-stage-variable-speed-ac-tampa.html /learning-center/single-stage-two-stage-variable-speed-ac-tampa/ 301
+/pages/learning-center/single-stage-two-stage-variable-speed-ac-tampa /learning-center/single-stage-two-stage-variable-speed-ac-tampa/ 301
+/pages/learning-center/smart-vs-programmable-thermostat-tampa.html /learning-center/smart-vs-programmable-thermostat-tampa/ 301
+/pages/learning-center/smart-vs-programmable-thermostat-tampa /learning-center/smart-vs-programmable-thermostat-tampa/ 301
+/pages/learning-center/tampa-homebuyer-existing-ac.html /learning-center/tampa-homebuyer-existing-ac/ 301
+/pages/learning-center/tampa-homebuyer-existing-ac /learning-center/tampa-homebuyer-existing-ac/ 301
+/pages/learning-center/whole-home-dehumidifier-vs-ac-tampa.html /learning-center/whole-home-dehumidifier-vs-ac-tampa/ 301
+/pages/learning-center/whole-home-dehumidifier-vs-ac-tampa /learning-center/whole-home-dehumidifier-vs-ac-tampa/ 301
+/blog/5-signs-your-ac-is-dying.html /blog/5-signs-your-ac-is-dying/ 301
+/blog/5-signs-your-ac-is-dying /blog/5-signs-your-ac-is-dying/ 301
+/blog/ac-breaker-keeps-tripping-tampa.html /blog/ac-breaker-keeps-tripping-tampa/ 301
+/blog/ac-breaker-keeps-tripping-tampa /blog/ac-breaker-keeps-tripping-tampa/ 301
+/blog/ac-burning-smell-cooling-tampa.html /blog/ac-burning-smell-cooling-tampa/ 301
+/blog/ac-burning-smell-cooling-tampa /blog/ac-burning-smell-cooling-tampa/ 301
+/blog/ac-capacitor-looks-normal-tampa.html /blog/ac-capacitor-looks-normal-tampa/ 301
+/blog/ac-capacitor-looks-normal-tampa /blog/ac-capacitor-looks-normal-tampa/ 301
+/blog/ac-compressor-replacement-worth-it-tampa.html /blog/ac-compressor-replacement-worth-it-tampa/ 301
+/blog/ac-compressor-replacement-worth-it-tampa /blog/ac-compressor-replacement-worth-it-tampa/ 301
+/blog/ac-drain-line-keeps-clogging-tampa.html /blog/ac-drain-line-keeps-clogging-tampa/ 301
+/blog/ac-drain-line-keeps-clogging-tampa /blog/ac-drain-line-keeps-clogging-tampa/ 301
+/blog/ac-fan-auto-vs-on-tampa.html /blog/ac-fan-auto-vs-on-tampa/ 301
+/blog/ac-fan-auto-vs-on-tampa /blog/ac-fan-auto-vs-on-tampa/ 301
+/blog/ac-filter-removal-cooling-tampa.html /blog/ac-filter-removal-cooling-tampa/ 301
+/blog/ac-filter-removal-cooling-tampa /blog/ac-filter-removal-cooling-tampa/ 301
+/blog/ac-keeps-turning-on-and-off-tampa.html /blog/ac-keeps-turning-on-and-off-tampa/ 301
+/blog/ac-keeps-turning-on-and-off-tampa /blog/ac-keeps-turning-on-and-off-tampa/ 301
+/blog/ac-not-restarting-after-power-outage-tampa.html /blog/ac-not-restarting-after-power-outage-tampa/ 301
+/blog/ac-not-restarting-after-power-outage-tampa /blog/ac-not-restarting-after-power-outage-tampa/ 301
+/blog/ac-off-leaving-town-tampa.html /blog/ac-off-leaving-town-tampa/ 301
+/blog/ac-off-leaving-town-tampa /blog/ac-off-leaving-town-tampa/ 301
+/blog/ac-parts-warranty-labor-tampa.html /blog/ac-parts-warranty-labor-tampa/ 301
+/blog/ac-parts-warranty-labor-tampa /blog/ac-parts-warranty-labor-tampa/ 301
+/blog/ac-recharge-include-leak-repair-tampa.html /blog/ac-recharge-include-leak-repair-tampa/ 301
+/blog/ac-recharge-include-leak-repair-tampa /blog/ac-recharge-include-leak-repair-tampa/ 301
+/blog/ac-repair-quote-questions-tampa.html /blog/ac-repair-quote-questions-tampa/ 301
+/blog/ac-repair-quote-questions-tampa /blog/ac-repair-quote-questions-tampa/ 301
+/blog/ac-replacement-electrical-panel-upgrade-tampa.html /blog/ac-replacement-electrical-panel-upgrade-tampa/ 301
+/blog/ac-replacement-electrical-panel-upgrade-tampa /blog/ac-replacement-electrical-panel-upgrade-tampa/ 301
+/blog/ac-running-in-rain-tampa.html /blog/ac-running-in-rain-tampa/ 301
+/blog/ac-running-in-rain-tampa /blog/ac-running-in-rain-tampa/ 301
+/blog/ac-running-not-cooling-tampa.html /blog/ac-running-not-cooling-tampa/ 301
+/blog/ac-running-not-cooling-tampa /blog/ac-running-not-cooling-tampa/ 301
+/blog/ac-smells-musty-at-startup-tampa.html /blog/ac-smells-musty-at-startup-tampa/ 301
+/blog/ac-smells-musty-at-startup-tampa /blog/ac-smells-musty-at-startup-tampa/ 301
+/blog/ac-surge-protector-vs-circuit-breaker-tampa.html /blog/ac-surge-protector-vs-circuit-breaker-tampa/ 301
+/blog/ac-surge-protector-vs-circuit-breaker-tampa /blog/ac-surge-protector-vs-circuit-breaker-tampa/ 301
+/blog/ac-wont-shut-off-thermostat-tampa.html /blog/ac-wont-shut-off-thermostat-tampa/ 301
+/blog/ac-wont-shut-off-thermostat-tampa /blog/ac-wont-shut-off-thermostat-tampa/ 301
+/blog/bathroom-fan-with-ac-on-tampa.html /blog/bathroom-fan-with-ac-on-tampa/ 301
+/blog/bathroom-fan-with-ac-on-tampa /blog/bathroom-fan-with-ac-on-tampa/ 301
+/blog/bedroom-warmer-door-closed-tampa.html /blog/bedroom-warmer-door-closed-tampa/ 301
+/blog/bedroom-warmer-door-closed-tampa /blog/bedroom-warmer-door-closed-tampa/ 301
+/blog/blank-thermostat-ac-not-starting-tampa.html /blog/blank-thermostat-ac-not-starting-tampa/ 301
+/blog/blank-thermostat-ac-not-starting-tampa /blog/blank-thermostat-ac-not-starting-tampa/ 301
+/blog/ceiling-fan-empty-room-tampa.html /blog/ceiling-fan-empty-room-tampa/ 301
+/blog/ceiling-fan-empty-room-tampa /blog/ceiling-fan-empty-room-tampa/ 301
+/blog/central-ac-bring-fresh-air-tampa.html /blog/central-ac-bring-fresh-air-tampa/ 301
+/blog/central-ac-bring-fresh-air-tampa /blog/central-ac-bring-fresh-air-tampa/ 301
+/blog/closing-ac-vents-unused-rooms-tampa.html /blog/closing-ac-vents-unused-rooms-tampa/ 301
+/blog/closing-ac-vents-unused-rooms-tampa /blog/closing-ac-vents-unused-rooms-tampa/ 301
+/blog/cover-outdoor-ac-unit-tampa.html /blog/cover-outdoor-ac-unit-tampa/ 301
+/blog/cover-outdoor-ac-unit-tampa /blog/cover-outdoor-ac-unit-tampa/ 301
+/blog/ductwork-separate-ac-replacement-quote-tampa.html /blog/ductwork-separate-ac-replacement-quote-tampa/ 301
+/blog/ductwork-separate-ac-replacement-quote-tampa /blog/ductwork-separate-ac-replacement-quote-tampa/ 301
+/blog/ecm-blower-variable-speed-ac-tampa.html /blog/ecm-blower-variable-speed-ac-tampa/ 301
+/blog/ecm-blower-variable-speed-ac-tampa /blog/ecm-blower-variable-speed-ac-tampa/ 301
+/blog/evaporator-coil-quote-new-air-handler-tampa.html /blog/evaporator-coil-quote-new-air-handler-tampa/ 301
+/blog/evaporator-coil-quote-new-air-handler-tampa /blog/evaporator-coil-quote-new-air-handler-tampa/ 301
+/blog/furniture-blocking-ac-return-vent-tampa.html /blog/furniture-blocking-ac-return-vent-tampa/ 301
+/blog/furniture-blocking-ac-return-vent-tampa /blog/furniture-blocking-ac-return-vent-tampa/ 301
+/blog/heat-pump-air-feels-cool-heating-tampa.html /blog/heat-pump-air-feels-cool-heating-tampa/ 301
+/blog/heat-pump-air-feels-cool-heating-tampa /blog/heat-pump-air-feels-cool-heating-tampa/ 301
+/blog/heat-pump-outdoor-fan-stops-heating-tampa.html /blog/heat-pump-outdoor-fan-stops-heating-tampa/ 301
+/blog/heat-pump-outdoor-fan-stops-heating-tampa /blog/heat-pump-outdoor-fan-stops-heating-tampa/ 301
+/blog/heat-pump-reversing-valve-tampa.html /blog/heat-pump-reversing-valve-tampa/ 301
+/blog/heat-pump-reversing-valve-tampa /blog/heat-pump-reversing-valve-tampa/ 301
+/blog/heat-pump-vs-space-heater-tampa.html /blog/heat-pump-vs-space-heater-tampa/ 301
+/blog/heat-pump-vs-space-heater-tampa /blog/heat-pump-vs-space-heater-tampa/ 301
+/blog/ice-on-ac-line-tampa.html /blog/ice-on-ac-line-tampa/ 301
+/blog/ice-on-ac-line-tampa /blog/ice-on-ac-line-tampa/ 301
+/blog/indoor-humidity-meters-different-readings-tampa.html /blog/indoor-humidity-meters-different-readings-tampa/ 301
+/blog/indoor-humidity-meters-different-readings-tampa /blog/indoor-humidity-meters-different-readings-tampa/ 301
+/blog/lower-energy-bill-tampa-hvac-tips.html /blog/lower-energy-bill-tampa-hvac-tips/ 301
+/blog/lower-energy-bill-tampa-hvac-tips /blog/lower-energy-bill-tampa-hvac-tips/ 301
+/blog/lower-thermostat-cool-faster-tampa.html /blog/lower-thermostat-cool-faster-tampa/ 301
+/blog/lower-thermostat-cool-faster-tampa /blog/lower-thermostat-cool-faster-tampa/ 301
+/blog/mini-split-dry-mode-vs-cooling-tampa.html /blog/mini-split-dry-mode-vs-cooling-tampa/ 301
+/blog/mini-split-dry-mode-vs-cooling-tampa /blog/mini-split-dry-mode-vs-cooling-tampa/ 301
+/blog/mini-split-leaking-water-indoors-tampa.html /blog/mini-split-leaking-water-indoors-tampa/ 301
+/blog/mini-split-leaking-water-indoors-tampa /blog/mini-split-leaking-water-indoors-tampa/ 301
+/blog/new-ac-refrigerant-line-set-tampa.html /blog/new-ac-refrigerant-line-set-tampa/ 301
+/blog/new-ac-refrigerant-line-set-tampa /blog/new-ac-refrigerant-line-set-tampa/ 301
+/blog/new-thermostat-included-ac-replacement-tampa.html /blog/new-thermostat-included-ac-replacement-tampa/ 301
+/blog/new-thermostat-included-ac-replacement-tampa /blog/new-thermostat-included-ac-replacement-tampa/ 301
+/blog/open-windows-cool-morning-humidity-tampa.html /blog/open-windows-cool-morning-humidity-tampa/ 301
+/blog/open-windows-cool-morning-humidity-tampa /blog/open-windows-cool-morning-humidity-tampa/ 301
+/blog/outdoor-ac-rattling-tampa.html /blog/outdoor-ac-rattling-tampa/ 301
+/blog/outdoor-ac-rattling-tampa /blog/outdoor-ac-rattling-tampa/ 301
+/blog/outside-ac-fan-humming-not-spinning-tampa.html /blog/outside-ac-fan-humming-not-spinning-tampa/ 301
+/blog/outside-ac-fan-humming-not-spinning-tampa /blog/outside-ac-fan-humming-not-spinning-tampa/ 301
+/blog/refrigerant-recovery-ac-repair-quote-tampa.html /blog/refrigerant-recovery-ac-repair-quote-tampa/ 301
+/blog/refrigerant-recovery-ac-repair-quote-tampa /blog/refrigerant-recovery-ac-repair-quote-tampa/ 301
+/blog/replace-only-outdoor-ac-unit-tampa.html /blog/replace-only-outdoor-ac-unit-tampa/ 301
+/blog/replace-only-outdoor-ac-unit-tampa /blog/replace-only-outdoor-ac-unit-tampa/ 301
+/blog/tampa-ac-maintenance-checklist.html /blog/tampa-ac-maintenance-checklist/ 301
+/blog/tampa-ac-maintenance-checklist /blog/tampa-ac-maintenance-checklist/ 301
+/blog/thermostat-says-aux-heat-tampa.html /blog/thermostat-says-aux-heat-tampa/ 301
+/blog/thermostat-says-aux-heat-tampa /blog/thermostat-says-aux-heat-tampa/ 301
+/blog/thermostat-says-wait-ac-start-tampa.html /blog/thermostat-says-wait-ac-start-tampa/ 301
+/blog/thermostat-says-wait-ac-start-tampa /blog/thermostat-says-wait-ac-start-tampa/ 301
+/blog/wash-disposable-pleated-ac-filter-tampa.html /blog/wash-disposable-pleated-ac-filter-tampa/ 301
+/blog/wash-disposable-pleated-ac-filter-tampa /blog/wash-disposable-pleated-ac-filter-tampa/ 301
+/blog/water-ac-drain-pan-tampa.html /blog/water-ac-drain-pan-tampa/ 301
+/blog/water-ac-drain-pan-tampa /blog/water-ac-drain-pan-tampa/ 301
+/blog/water-dripping-ac-ceiling-vent-tampa.html /blog/water-dripping-ac-ceiling-vent-tampa/ 301
+/blog/water-dripping-ac-ceiling-vent-tampa /blog/water-dripping-ac-ceiling-vent-tampa/ 301
+/blog/what-ac-contactor-does-tampa.html /blog/what-ac-contactor-does-tampa/ 301
+/blog/what-ac-contactor-does-tampa /blog/what-ac-contactor-does-tampa/ 301
+/blog/whistling-ac-return-vent-tampa.html /blog/whistling-ac-return-vent-tampa/ 301
+/blog/whistling-ac-return-vent-tampa /blog/whistling-ac-return-vent-tampa/ 301
+/blog/why-your-tampa-home-feels-humid.html /blog/why-your-tampa-home-feels-humid/ 301
+/blog/why-your-tampa-home-feels-humid /blog/why-your-tampa-home-feels-humid/ 301
+/pages/locations/lutz.html / 301
+/pages/locations/lutz / 301
+/pages/services/ac/ac-repair.html /services/air-conditioning-repair/ 301
+/pages/services/ac/ac-repair /services/air-conditioning-repair/ 301
+
+# Wildcard rules last: Cloudflare caps dynamic rules at 100 and counts rules after a wildcard as dynamic.
+/ac-diagnostic-service-in-tampa/* /services/air-conditioning/ 301
+/air-conditioning-repair-services-in-lutz/* / 301
+/air-conditioning-repair-temple-terrace/* /service-areas/temple-terrace-fl/ 301
+/air-conditioning-repair-east-tampa/* /pages/locations/east-tampa 301
+/air-conditioning-repair-university-fl/* /pages/locations/university-area 301
+/heating-installation-in-tampa/* /services/heat-pump-installation/ 301
+/heat-pump-installation-cooling-mode/* /services/heat-pump-installation/ 301
+/hvac-services-in-pinellas-county/* /service-areas/ 301
