@@ -383,14 +383,16 @@ class Site:
             if not page:
                 warn(f"excluding hub link with missing HTML: {url}")
                 continue
-            match = re.fullmatch(r"AC Repair in ([^,\n]+), Florida", page.h1s[0]) if len(page.h1s) == 1 else None
+            # Accepts the old "AC Repair in X, Florida" and the title-led "X, FL AC Repair and Installation" H1s.
+            match = (re.fullmatch(r"AC Repair in ([^,\n]+), Florida|([^,\n]+), FL AC Repair and Installation", page.h1s[0])
+                     if len(page.h1s) == 1 else None)
             if not match:
                 continue
             problem = page.problem()
             if problem:
                 warn(f"excluding location {url}: {problem}")
                 continue
-            city = match[1]
+            city = match[1] or match[2]
             if not all(c.isalpha() or c in " '-’." for c in city) or not any(c.isalpha() for c in city):
                 raise Error(f"invalid location name in H1: {city!r}")
             if city in cities:
