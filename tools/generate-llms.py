@@ -40,8 +40,6 @@ Address: 18711 N Dale Mabry Hwy, Suite 7, Lutz, Florida 33548. Phone: (813) 922-
 - [Air conditioning services](https://callontheway.com/services/air-conditioning/): Overview of cooling services.
 - [Air conditioning repair](https://callontheway.com/services/air-conditioning-repair/): AC diagnosis and repair.
 - [AC installation](https://callontheway.com/services/air-conditioner-installation/): New air conditioning system installation.
-- [AC replacement](https://callontheway.com/pages/services/ac/ac-replacement.html): Replacing an existing air conditioning system.
-- [AC maintenance](https://callontheway.com/pages/services/ac/ac-maintenance.html): Routine air conditioning maintenance.
 
 ## Heating
 
@@ -49,7 +47,6 @@ Address: 18711 N Dale Mabry Hwy, Suite 7, Lutz, Florida 33548. Phone: (813) 922-
 - [Furnace repair](https://callontheway.com/services/furnace-repair/): Gas and electric furnace repair.
 - [Heat Pump repair](https://callontheway.com/services/heat-pump-repair/): Heat Pump diagnosis and repair.
 - [Heat Pump installation](https://callontheway.com/services/heat-pump-installation/): New Heat Pump system installation.
-- [Heating Tune-Up](https://callontheway.com/pages/services/heating/heating-tune-up.html): Heating system maintenance.
 
 ## Indoor air quality
 
