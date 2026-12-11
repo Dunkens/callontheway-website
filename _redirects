@@ -9,35 +9,27 @@
 
 # AC Diagnostic (old Tampa page)
 /ac-diagnostic-service-in-tampa/ /services/air-conditioning/ 301
-/ac-diagnostic-service-in-tampa/* /services/air-conditioning/ 301
 
 # Lutz AC repair (business is in Lutz; the homepage covers it)
 /air-conditioning-repair-services-in-lutz/ / 301
-/air-conditioning-repair-services-in-lutz/* / 301
 
 # Temple Terrace AC repair
 /air-conditioning-repair-temple-terrace/ /service-areas/temple-terrace-fl/ 301
-/air-conditioning-repair-temple-terrace/* /service-areas/temple-terrace-fl/ 301
 
 # East Tampa AC repair
 /air-conditioning-repair-east-tampa/ /pages/locations/east-tampa 301
-/air-conditioning-repair-east-tampa/* /pages/locations/east-tampa 301
 
 # University area AC repair
 /air-conditioning-repair-university-fl/ /pages/locations/university-area 301
-/air-conditioning-repair-university-fl/* /pages/locations/university-area 301
 
 # Heating installation
 /heating-installation-in-tampa/ /services/heat-pump-installation/ 301
-/heating-installation-in-tampa/* /services/heat-pump-installation/ 301
 
 # Heat Pump installation
 /heat-pump-installation-cooling-mode/ /services/heat-pump-installation/ 301
-/heat-pump-installation-cooling-mode/* /services/heat-pump-installation/ 301
 
 # HVAC services Pinellas County
 /hvac-services-in-pinellas-county/ /service-areas/ 301
-/hvac-services-in-pinellas-county/* /service-areas/ 301
 
 # --- December 2026 URL restructure (approved by Dustin): old /pages/... and .html URLs -> flat URLs ---
 
@@ -259,3 +251,13 @@
 /pages/locations/lutz / 301
 /pages/services/ac/ac-repair.html /services/air-conditioning-repair/ 301
 /pages/services/ac/ac-repair /services/air-conditioning-repair/ 301
+
+# Wildcard rules last: Cloudflare caps dynamic rules at 100 and counts rules after a wildcard as dynamic.
+/ac-diagnostic-service-in-tampa/* /services/air-conditioning/ 301
+/air-conditioning-repair-services-in-lutz/* / 301
+/air-conditioning-repair-temple-terrace/* /service-areas/temple-terrace-fl/ 301
+/air-conditioning-repair-east-tampa/* /pages/locations/east-tampa 301
+/air-conditioning-repair-university-fl/* /pages/locations/university-area 301
+/heating-installation-in-tampa/* /services/heat-pump-installation/ 301
+/heat-pump-installation-cooling-mode/* /services/heat-pump-installation/ 301
+/hvac-services-in-pinellas-county/* /service-areas/ 301
