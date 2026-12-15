@@ -61,14 +61,14 @@ Address: 18711 N Dale Mabry Hwy, Suite 7, Lutz, Florida 33548. Phone: (813) 922-
 - [Service locations](https://callontheway.com/service-areas/): Published service location directory.
 - [Lutz](https://callontheway.com/): AC repair and HVAC services in Lutz.
 - [Wesley Chapel](https://callontheway.com/service-areas/wesley-chapel-fl/): AC repair and HVAC services in Wesley Chapel.
-- [Carrollwood](https://callontheway.com/pages/locations/carrollwood.html): AC repair and HVAC services in Carrollwood.
-- [New Tampa](https://callontheway.com/pages/locations/new-tampa.html): AC repair and HVAC services in New Tampa.
+- [Carrollwood](https://callontheway.com/pages/locations/carrollwood): AC repair and HVAC services in Carrollwood.
+- [New Tampa](https://callontheway.com/pages/locations/new-tampa): AC repair and HVAC services in New Tampa.
 - [Land O' Lakes](https://callontheway.com/service-areas/land-o-lakes-fl/): AC repair and HVAC services in Land O' Lakes.
-- [Seminole Heights](https://callontheway.com/pages/locations/seminole-heights.html): AC repair and HVAC services in Seminole Heights.
+- [Seminole Heights](https://callontheway.com/pages/locations/seminole-heights): AC repair and HVAC services in Seminole Heights.
 - [Temple Terrace](https://callontheway.com/service-areas/temple-terrace-fl/): AC repair and HVAC services in Temple Terrace.
-- [East Tampa](https://callontheway.com/pages/locations/east-tampa.html): AC repair and HVAC services in East Tampa.
-- [University Area](https://callontheway.com/pages/locations/university-area.html): AC repair and HVAC services in University Area.
-- [Northdale](https://callontheway.com/pages/locations/northdale.html): AC repair and HVAC services in Northdale.
+- [East Tampa](https://callontheway.com/pages/locations/east-tampa): AC repair and HVAC services in East Tampa.
+- [University Area](https://callontheway.com/pages/locations/university-area): AC repair and HVAC services in University Area.
+- [Northdale](https://callontheway.com/pages/locations/northdale): AC repair and HVAC services in Northdale.
 - [Spring Hill](https://callontheway.com/service-areas/spring-hill-fl/): AC repair and HVAC services in Spring Hill.
 - [Dade City](https://callontheway.com/service-areas/dade-city-fl/): AC repair and HVAC services in Dade City.
 - [Zephyrhills](https://callontheway.com/service-areas/zephyrhills-fl/): AC repair and HVAC services in Zephyrhills.
